@@ -1,0 +1,87 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+ENV/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Model files and checkpoints
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.safetensors
+*.pkl
+*.pickle
+*.joblib
+
+# Data files
+*.csv
+*.json
+*.jsonl
+*.parquet
+*.feather
+*.hdf5
+*.h5
+*.npz
+
+# Logs and outputs
+*.log
+*.out
+logs/
+outputs/
+results/
+wandb/
+mlruns/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# UV (Python package manager)
+.uv_cache/
+
+# Project specific
+experiments/
+checkpoints/
+models/
+data/
+datasets/
+
+news.tar.gz
+news/
